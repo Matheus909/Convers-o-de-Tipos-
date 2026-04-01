@@ -1,0 +1,15 @@
+#include <stdio.h>
+
+int main() {
+    int numero;
+    float convertido;
+
+    printf("Digite um número inteiro: ");
+    scanf("%d", &numero);
+
+    convertido = (float) numero;
+
+    printf("Número em float: %.2f\n", convertido);
+
+    return 0;
+}
